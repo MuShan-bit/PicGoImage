@@ -1,6 +1,13 @@
 {
   "version": 1,
   "images": {
+    "b9f29dd4474d158f4e9499a8d8c0432edea52576874084ccebfc484f90085737": {
+      "path": "img-deduplicate/b9f29dd4474d158f4e9499a8d8c0432edea52576874084ccebfc484f90085737.png",
+      "url": "https://cdn.jsdelivr.net/gh/MuShan-bit/PicGoImage@main/img-deduplicate/b9f29dd4474d158f4e9499a8d8c0432edea52576874084ccebfc484f90085737.png",
+      "size": 2110762,
+      "mimeType": "image/png",
+      "createdAt": "2026-12-02T06:38:01.507Z"
+    },
     "d366dda24cd947758fbdb2286f9e4e69e8cfc01c5a1f8c1edb8e41584ea3eefb": {
       "path": "img-deduplicate/d366dda24cd947758fbdb2286f9e4e69e8cfc01c5a1f8c1edb8e41584ea3eefb.png",
       "url": "https://cdn.jsdelivr.net/gh/MuShan-bit/PicGoImage@main/img-deduplicate/d366dda24cd947758fbdb2286f9e4e69e8cfc01c5a1f8c1edb8e41584ea3eefb.png",
